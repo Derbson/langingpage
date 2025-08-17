@@ -1,0 +1,113 @@
+
+:root {
+    /* Tema claro (mais "concreto"/clean) */
+    --primary:#f97316; /* laranja construção */
+    --bg:#f6f7f9;      /* fundo claro concreto */
+    --surface:#ffffff; /* cartões/branco */
+    --text:#0f172a;    /* texto escuro */
+    --muted:#475569;   /* texto secundário */
+    --accent:#16a34a;  /* verde selos */
+    --border: rgba(2,6,23,.08);
+    --shadow: 0 8px 24px rgba(2,6,23,.06);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto;color:var(--text);background: var(--bg)}
+a{color:inherit;text-decoration:none}
+.container{max-width:1140px;margin:0 auto;padding:0 16px}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--primary);color:#fff;padding:.85rem 1.05rem;border-radius:.8rem;border:1px solid var(--border);font-weight:700;cursor:pointer;box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--border);box-shadow:none}
+.btn.whatsapp{background:#25D366}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;padding:1.25rem;box-shadow:var(--shadow)}
+.chip{font-size:.65rem;letter-spacing:.15em;color:var(--muted);text-transform:uppercase}
+.muted{color:var(--muted)}
+
+/* Header */
+header.sticky{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-weight:900}
+.brand span{color:var(--primary)}
+.nav-links{display:flex;gap:16px}
+.burger{display:none;cursor:pointer}
+@media (max-width: 900px){
+    .nav-links{display:none;position:absolute;left:16px;right:16px;top:64px;flex-direction:column;background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px;box-shadow:var(--shadow)}
+    .burger{display:block}
+}
+
+/* Sections */
+.hero{padding:64px 0}
+.grid-2{display:grid;grid-template-columns:1.1fr 1fr;gap:24px;align-items:center}
+@media (max-width: 992px){.grid-2{grid-template-columns:1fr}}
+.diferenciais,.servicos,.cases,.testimonials,.faq,.contato{padding:40px 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid-2x{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media (max-width: 992px){.grid-3{grid-template-columns:1fr} .grid-2x{grid-template-columns:1fr}}
+.center{text-align:center}
+
+.clientes {
+    padding: 60px 20px;
+    background: #f9f9f9;
+}
+
+.logos-slider {
+    overflow: hidden;
+    position: relative;
+    margin-top: 30px;
+}
+
+.logos-track {
+    display: flex;
+    gap: 40px;
+    animation: slide 20s linear infinite;
+}
+
+.logos-track img {
+    height: 60px;
+    object-fit: contain;
+    filter: grayscale(100%);
+    transition: filter 0.3s;
+}
+
+.logos-track img:hover {
+    filter: grayscale(0%);
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+
+/* Footer */
+.site-footer{background:#1f2937;color:#e5e7eb;margin-top:40px;border-top:1px solid rgba(255,255,255,.06)}
+.site-footer .inner{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.3fr;gap:28px;padding:44px 16px}
+.site-footer h4{margin:0 0 10px 0;color:#fde047;letter-spacing:.02em}
+.site-footer small.badge{background:transparent;border-color:rgba(255,255,255,.2);color:#93c5fd}
+.site-footer .brand-block h3{margin:.4rem 0 1rem 0;color:#fde047;font-size:1.8rem;line-height:1.2}
+.site-footer a{color:#e5e7eb}
+.site-footer a:hover{opacity:.9}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.site-footer .social{display:none}
+.social-follow{display:flex;align-items:center;gap:14px;margin-top:16px;font-weight:700;color:#fff}
+.social-follow span{font-size:.9rem;letter-spacing:.06em}
+.social-follow a{display:inline-flex;width:28px;height:28px;align-items:center;justify-content:center;border-radius:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15)}
+.social-follow a svg{width:16px;height:16px;fill:#fff}
+.social-follow a:hover{background:rgba(255,255,255,.18)}
+.site-footer .copyright{border-top:1px solid rgba(255,255,255,.08);padding:14px 16px;color:#cbd5e1}
+
+/* Form */
+form .row{display:grid;gap:10px;margin-bottom:12px}
+input,textarea,select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--border);background:#f8fafc;color:var(--text)}
+textarea{min-height:120px;resize:vertical}
+.ok{color:#16a34a}
+.err{color:#ef4444}
+.badge{display:inline-block;border:1px solid var(--border);border-radius:999px;padding:4px 10px;font-size:.78rem;color:var(--muted);background:#fff}
+
+/* Cases slider */
+.case-header{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.filter{display:flex;gap:8px;align-items:center}
+.stage{display:flex;gap:6px}
+.stage button{border:1px solid var(--border);background:#fff;padding:6px 10px;border-radius:10px;cursor:pointer}
+.stage button.active{background:var(--primary);color:#fff}
+.case-card img{width:100%;border-radius:12px;border:1px solid var(--border)}
+.controls{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.controls button{border:1px solid var(--border);background:#fff;padding:8px 12px;border-radius:10px;cursor:pointer}

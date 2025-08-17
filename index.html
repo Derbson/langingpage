@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Obras & Reformas para Lojas de Shopping — HTML + JS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link:js href="css/style.css"></link:js>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="sticky">
+    <div class="container nav">
+      <div class="brand">Shop<span>Fit</span> Obras</div>
+      <nav class="nav-links" id="navLinks">
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#cases">Cases</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contato" class="btn" style="padding:.4rem .8rem">Orçamento</a>
+      </nav>
+      <div class="burger" id="burger" aria-label="menu">☰</div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container grid-2">
+      <div>
+        <div class="badge">Especialistas em varejo • Obras rápidas e noturnas</div>
+        <h1 style="font-size:44px;line-height:1.08;margin:.7rem 0 1rem 0">Obras e reformas para <br/>lojas de shopping</h1>
+        <p class="muted" style="font-size:1.125rem">Layout novo, adequações e manutenção sem parar sua operação. Equipe própria, ART/CREA, segurança e prazos curtos.</p>
+        <div style="margin-top:18px; display:flex; gap:8px; flex-wrap:wrap">
+          <a class="btn whatsapp" href="https://wa.me/5585999990000?text=Olá,%20quero%20um%20orçamento%20para%20obra%20em%20loja" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          <a class="btn ghost" href="#cases">Ver portfólio</a>
+        </div>
+        <div style="margin-top:10px" class="muted small">Atuação em shopping centers • Execução noturna • Licenças e ART</div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1600&auto=format&fit=crop" alt="Obra em loja" style="width:100%;height:auto;border-radius:16px;border:1px solid var(--border)" />
+    </div>
+  </section>
+
+  <!-- DIFERENCIAIS -->
+  <section class="diferenciais" id="diferenciais">
+    <div class="container">
+      <div class="center" style="margin-bottom:12px">
+        <div class="chip">Diferenciais</div>
+        <h2 style="margin:.25rem 0 0 0">Por que nos escolher</h2>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div style="font-weight:700;margin-bottom:.4rem">Execução noturna</div><div class="muted">Trabalhamos fora do horário comercial para reduzir impacto na operação e cumprir exigências do shopping.</div></div>
+        <div class="card"><div style="font-weight:700;margin-bottom:.4rem">Compliance e ART</div><div class="muted">Projeto com ART/CREA, NR's, PPCI e apoio no processo com a administradora do shopping.</div></div>
+        <div class="card"><div style="font-weight:700;margin-bottom:.4rem">Prazo e acabamento</div><div class="muted">Cronograma realista, equipe própria e acabamento de padrão varejo premium.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos" id="servicos">
+    <div class="container">
+      <div class="center" style="margin-bottom:12px">
+        <div class="chip">Serviços</div>
+        <h2 style="margin:.25rem 0 0 0">Do layout ao pós-obra</h2>
+        <p class="muted">Soluções completas para lojas novas, retrofit e manutenções.</p>
+      </div>
+      <div class="grid-2x">
+        <div class="card" style="border:1px solid var(--border)">
+          <div style="font-weight:800;font-size:1.1rem">Reforma completa</div>
+          <ul class="muted" style="line-height:1.9;padding-left:1rem;margin:.6rem 0 0 0">
+            <li>• Demolição e obra civil</li>
+            <li>• Forro, iluminação e elétrica</li>
+            <li>• Piso, marcenaria e pintura</li>
+          </ul>
+        </div>
+        <div class="card" style="border:1px solid var(--border)">
+          <div style="font-weight:800;font-size:1.1rem">Adequações e retrofit</div>
+          <ul class="muted" style="line-height:1.9;padding-left:1rem;margin:.6rem 0 0 0">
+            <li>• Troca de layout e comunicação visual</li>
+            <li>• Ampliação de provadores e vitrines</li>
+            <li>• Padronização de franquias</li>
+          </ul>
+        </div>
+        <div class="card" style="border:1px solid var(--border)">
+          <div style="font-weight:800;font-size:1.1rem">Instalações técnicas</div>
+          <ul class="muted" style="line-height:1.9;padding-left:1rem;margin:.6rem 0 0 0">
+            <li>• Elétrica e SPDA</li>
+            <li>• Ar-condicionado e exaustão</li>
+            <li>• CFTV e cabeamento</li>
+          </ul>
+        </div>
+        <div class="card" style="border:1px solid var(--border)">
+          <div style="font-weight:800;font-size:1.1rem">Manutenção rápida</div>
+          <ul class="muted" style="line-height:1.9;padding-left:1rem;margin:.6rem 0 0 0">
+            <li>• Correções emergenciais</li>
+            <li>• Pintura, pequenos reparos</li>
+            <li>• Troca de luminárias e tomadas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES (interativo + filtro por obra) -->
+  <section class="cases" id="cases">
+    <div class="container">
+      <div class="center" style="margin-bottom:12px">
+        <div class="chip">Cases</div>
+        <h2 style="margin:.25rem 0 8px 0">Antes • Durante • Depois</h2>
+        <div class="filter">
+          <label class="muted">Filtrar por obra:</label>
+          <select id="obraFilter"></select>
+        </div>
+      </div>
+
+      <div id="casesWrap" class="grid-3"><!-- preenchido via JS --></div>
+    </div>
+  </section>
+
+  <!-- TESTEMUNHOS -->
+  <section class="testimonials" id="depoimentos">
+    <div class="container">
+      <div class="center" style="margin-bottom:12px">
+        <div class="chip">Depoimentos</div>
+        <h2 style="margin:.25rem 0 0 0">O que dizem os lojistas</h2>
+      </div>
+      <div class="grid-2x">
+        <div class="card"><div style="font-size:1.05rem">“Obra noturna, loja aberta no dia seguinte. Entrega impecável.”</div><div class="muted" style="margin-top:.6rem">Camila • Gerente de Operações</div></div>
+        <div class="card"><div style="font-size:1.05rem">“Apoiaram toda a aprovação com o shopping e cumpriram o prazo.”</div><div class="muted" style="margin-top:.6rem">Rafael • Franqueado</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="center" style="margin-bottom:12px">
+        <div class="chip">FAQ</div>
+        <h2 style="margin:.25rem 0 0 0">Perguntas frequentes</h2>
+      </div>
+      <div class="grid-2x">
+        <div class="card"><div style="font-weight:700">Vocês trabalham à noite?</div><div class="muted" style="margin-top:.35rem">Sim, executamos obras noturnas para atender regras dos shoppings e reduzir impacto.</div></div>
+        <div class="card"><div style="font-weight:700">Cuidam da aprovação com a administradora?</div><div class="muted" style="margin-top:.35rem">Apoiamos toda a documentação (ART/CREA, NR's, laudos) e interface com a administração.</div></div>
+        <div class="card"><div style="font-weight:700">Atendem quais cidades?</div><div class="muted" style="margin-top:.35rem">Personalizável — informe seu raio de atendimento que ajustamos o texto.</div></div>
+        <div class="card"><div style="font-weight:700">Prazo médio de uma reforma?</div><div class="muted" style="margin-top:.35rem">Depende do escopo. Pequenas adequações: 2–7 dias. Reforma completa: 10–30 dias.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO (completo) -->
+  <section class="contato" id="contato">
+    <div class="container">
+      <div class="center" style="margin-bottom:12px">
+        <div class="chip">Orçamento</div>
+        <h2 style="margin:.25rem 0 0 0">Conte sobre sua loja</h2>
+      </div>
+      <div class="card" style="max-width:820px;margin:0 auto">
+        <form id="formContato" novalidate>
+          <div class="row">
+            <label>Nome</label>
+            <input type="text" name="nome" required placeholder="Seu nome" />
+          </div>
+          <div class="row">
+            <label>E-mail</label>
+            <input type="email" name="email" required placeholder="seu@email.com" />
+          </div>
+          <div class="row">
+            <label>Telefone/WhatsApp</label>
+            <input type="text" name="telefone" required placeholder="(DDD) 90000-0000" />
+          </div>
+          <div class="row">
+            <label>Shopping / Cidade</label>
+            <input type="text" name="shopping" placeholder="Ex.: Shopping Iguatemi, Fortaleza/CE" />
+          </div>
+          <div class="row">
+            <label>Prazo desejado</label>
+            <select name="prazo">
+              <option value="">Selecione…</option>
+              <option>Urgente (até 7 dias)</option>
+              <option>Em 15–30 dias</option>
+              <option>Sem pressa / estudar viabilidade</option>
+            </select>
+          </div>
+          <div class="row">
+            <label>Descreva sua necessidade</label>
+            <textarea name="mensagem" required placeholder="Ex.: troca de piso e iluminação, adequação de layout, manutenção..."></textarea>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+            <button class="btn" type="submit">Enviar</button>
+            <a class="btn whatsapp" style="margin-left:0" target="_blank" rel="noopener" id="waLink">WhatsApp direto</a>
+            <span id="formMsg" class="muted"></span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- CLIENTES ATENDIDOS -->
+  <section class="clientes" id="clientes">
+    <div class="container center">
+      <div class="chip">Clientes</div>
+      <h2>Lojas que já atendemos</h2>
+    </div>
+
+    <div class="logos-slider">
+      <div class="logos-track">
+        <img src="imagens/logo1.png" alt="Cliente 1" />
+        <img src="imagens/logo2.png" alt="Cliente 2" />
+        <img src="imagens/logo3.png" alt="Cliente 3" />
+        <img src="imagens/logo4.png" alt="Cliente 4" />
+        <img src="imagens/logo5.png" alt="Cliente 5" />
+        <!-- pode repetir logos para efeito de loop -->
+      </div>
+    </div>
+  </section>
+  <footer class="site-footer">
+    <div class="container inner">
+      <div class="brand-block">
+        <small class="badge">PLATAFORMA IDEAL</small>
+        <h3>Oportunidades em<br/>novos projetos e obras.</h3>
+        <a href="#" class="muted" style="display:inline-flex;gap:6px;align-items:center">Login ↪</a>
+      </div>
+      <div>
+        <h4>PÁGINAS</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#servicos">Quem somos</a></li>
+          <li><a href="#cases">Casos de Sucesso</a></li>
+          <li><a href="#">Integrações</a></li>
+          <li><a href="#">Parceiros</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>TRANSPARÊNCIA</h4>
+        <ul>
+          <li><a href="#faq">Dúvidas Frequentes</a></li>
+          <li><a href="#">Política de Privacidade</a></li>
+          <li><a href="#">Termos de Uso</a></li>
+          <li><a href="#">Termo de Adesão</a></li>
+          <li><a href="#">LGPD</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>CONTATO</h4>
+        <ul>
+          <li>PABX — 11 3262-5217</li>
+          <li>Comercial — 11 94470-4660</li>
+          <li>Atendimento — 11 96632-1428</li>
+          <li><a href="mailto:atendimento@obrasonline.com.br">atendimento@obrasonline.com.br</a></li>
+          <li style="margin-top:8px">Alameda Rio Negro, 130<br/>Condomínio Stadium Escr. 206<br/>Alphaville Industrial – Barueri, SP<br/>CEP: 06454-000</li>
+        </ul>
+        <div class="social-follow">
+          <span>ACOMPANHE A SHOPFIT:</span>
+          <a href="#" target="_blank" aria-label="facebook" title="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M13 21v-8h3l1-3h-4V8c0-.9.3-1.5 1.6-1.5H17V3.2C16.4 3.1 15.2 3 14 3c-2.4 0-4 1.5-4 4.2V10H7v3h3v8h3z"/></svg>
+          </a>
+          <a href="#" target="_blank" aria-label="twitter" title="Twitter/X">
+            <svg viewBox="0 0 24 24"><path d="M3 4l7.4 8.1L3.5 20H6l5.7-6.3L16.8 20H21l-8-8.8L20.5 4H18l-5.3 5.9L7.2 4H3z"/></svg>
+          </a>
+          <a href="#" target="_blank" aria-label="youtube" title="YouTube">
+            <svg viewBox="0 0 24 24"><path d="M23 12c0-2.6-.3-4.3-.7-5.1-.4-.8-1-1.4-1.8-1.8C19.8 4.6 12 4.6 12 4.6s-7.8 0-8.5.5c-.8.4-1.4 1-1.8 1.8C1.3 7.7 1 9.4 1 12s.3 4.3.7 5.1c.4.8 1 1.4 1.8 1.8.7.5 8.5.5 8.5.5s7.8 0 8.5-.5c.8-.4 1.4-1 1.8-1.8.4-.8.7-2.5.7-5.1zM10 8.8l5.5 3.2L10 15.2V8.8z"/></svg>
+          </a>
+          <a href="#" target="_blank" aria-label="linkedin" title="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M4 3a2 2 0 110 4 2 2 0 010-4zM3 8h3v13H3V8zm6 0h3v2h.1c.4-.8 1.6-1.7 3.2-1.7 3.4 0 4.1 2.1 4.1 4.8V21h-3v-6.2c0-1.5 0-3.4-2.1-3.4s-2.4 1.6-2.4 3.3V21H9V8z"/></svg>
+          </a>
+          <a href="#" target="_blank" aria-label="instagram" title="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm10 2H7a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3zm-5 3.5A5.5 5.5 0 1112 18.5 5.5 5.5 0 0112 7.5zm6.2-.9a1 1 0 110 2 1 1 0 010-2z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <div class="container">© <span id="year"></span> • ShopFit Obras</div>
+    </div>
+  </footer>
+
+
+</body>
+</html>
